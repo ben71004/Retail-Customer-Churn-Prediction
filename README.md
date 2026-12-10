@@ -110,7 +110,7 @@ scikit-learn
 ### Installation and usage
 
 ```bash
-git clone https://github.com/<your-username>/customer-churn-segmentation.git
+git clone https://github.com/ben71004/customer-churn-segmentation.git
 cd customer-churn-segmentation
 pip install ucimlrepo openpyxl pandas numpy matplotlib seaborn scikit-learn
 jupyter notebook customer_intelligence.ipynb
